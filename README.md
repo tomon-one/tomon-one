@@ -21,7 +21,7 @@
 
 ### About
 
-- When something I need is missing, or the existing tools don't suit me, I just write my own. That's how **[cloudless](https://github.com/tomon-one/cloudless)**, **[byway](https://github.com/tomon-one/byway)**, **[Kogda Para?](https://github.com/tomon-one/kogda-para)**, **Pereliv**, **[Build Shard](https://www.nexusmods.com/cyberpunk2077/mods/36822)** and **[Radioport Hack](https://www.nexusmods.com/cyberpunk2077/mods/37625)** came to be
+- When something I need is missing, or the existing tools don't suit me, I just write my own. That's how **[cloudless](https://github.com/tomon-one/cloudless)**, **[byway](https://github.com/tomon-one/byway)**, **[Kogda Para?](https://github.com/tomon-one/kogda-para)**, **[Pereliv](https://github.com/tomon-one/pereliv)**, **[Build Shard](https://www.nexusmods.com/cyberpunk2077/mods/36822)** and **[Radioport Hack](https://www.nexusmods.com/cyberpunk2077/mods/37625)** came to be
 - Studying to be a system administrator
 - My PC is mostly for music and work: The Cardigans most of all
 - Monochrome, minimalism, and everything tuned to the last pixel
@@ -30,6 +30,7 @@
 
 ### Now
 
+- [Pereliv](https://github.com/tomon-one/pereliv) 0.1.0 "Iskra" — the first public pre-release is out. A lightweight local music player for Linux and Android with gapless playback, crossfade, loudness normalization, metadata editing, and customizable themes. Built from scratch as the successor to [Cloudless](https://github.com/tomon-one/cloudless).
 - **[Kogda Para?](https://github.com/tomon-one/kogda-para/releases/tag/r-%D0%93%D0%BE%D0%BB%D0%B5%D1%86.1.3.0)** 1.3.0 "Golets" is out: the app and website now show internships, exam periods, and breaks. Share a day’s schedule as an image or get an evening reminder about tomorrow’s first class. Maintenance from here on.
 - **[byway](https://github.com/tomon-one/byway/releases/tag/v0.4.1)** 0.4.1 "Ice Road" is out: the tested Xray-core moves to 26.11.9 (MPTCP closed), plus two fixes for swapping the core on routers with little flash. 0.4.0 rewrote it in ucode with over a hundred fixes, and home DNS no longer goes dark if byway fails to start
 - **Pereliv**, my new music player for Linux and Android, is in early development: it blends tracks at the join and keeps them at the same loudness. Its predecessor, [Cloudless](https://github.com/tomon-one/cloudless), is archived
