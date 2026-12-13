@@ -43,8 +43,8 @@
   <img src="assets/desktop-2026-12-13.webp" width="830" alt="Fedora 45 desktop with Hyprland, Quickshell calendar and weather, The Cardigans lyrics, and btop">
 </p>
 <p align="center">
-  <sub>Fedora 45 · Hyprland (Lua config) · custom Quickshell calendar and weather · kitty + zsh<br>
-  Ryzen 5 5600 · RX 9060 XT · 16 GB (single channel, long story) · 1440p @ 200 Hz</sub>
+  <sub>Fedora 45 · Hyprland (Lua config) · custom Quickshell config · kitty + zsh<br>
+  Ryzen 5 5600 · RX 9060 XT · 16 GB (single channel, long story) · MSI M480 PRO 2 TB NVMe · 1440p @ 200 Hz</sub>
 </p>
 
 ### Activity
