@@ -40,7 +40,7 @@
 ### Setup
 
 <p align="center">
-  <img src="assets/desktop.webp" width="830" alt="Fedora 45 desktop with Hyprland, Quickshell calendar and weather, The Cardigans lyrics, and btop">
+  <img src="assets/desktop-2026-12-13.webp" width="830" alt="Fedora 45 desktop with Hyprland, Quickshell calendar and weather, The Cardigans lyrics, and btop">
 </p>
 <p align="center">
   <sub>Fedora 45 · Hyprland (Lua config) · custom Quickshell calendar and weather · kitty + zsh<br>
