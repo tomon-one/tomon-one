@@ -31,7 +31,7 @@
 ### Now
 
 - **[tomon.space](https://tomon.space/)** is up in English and Russian. I hid eight game references on the home page.
-- [Pereliv](https://github.com/tomon-one/pereliv) 0.1.0 "Iskra": the first public pre-release is out. A lightweight local music player for Linux and Android with gapless playback, crossfade, loudness normalization, metadata editing, and customizable themes. Built from scratch as the successor to [Cloudless](https://github.com/tomon-one/cloudless).
+- [Pereliv](https://github.com/tomon-one/pereliv/releases/tag/pr-%D0%98%D1%81%D0%BA%D1%80%D0%B0.0.1.1) 0.1.1 "Iskra" is out in pre-release. The local music player loads album covers faster on Linux, previews gradient directions in Settings, and now resumes playback on Android when audio focus returns after a voice message.
 - **[Kogda Para?](https://github.com/tomon-one/kogda-para/releases/tag/r-%D0%93%D0%BE%D0%BB%D0%B5%D1%86.1.3.1)** 1.3.1 "Golets" is out: compare two groups’ schedules side by side or share both as one image. The Android app and website also show exam and consultation schedules.
 - **[byway](https://github.com/tomon-one/byway/releases/tag/v0.4.3)** 0.4.3 "Ice Road" is out. Routing can be set per list and per device, the main settings tab opens while checks run, and DNS recovers after the routing service restarts.
 - Two Cyberpunk 2077 mods: **[Build Shard](https://www.nexusmods.com/cyberpunk2077/mods/36822)** 1.1.0 labels your next perk in the game menus, and **[Radioport Hack](https://www.nexusmods.com/cyberpunk2077/mods/37625)** 1.1.0 plays PonPon Shit right in the target's ears, then burns out their port
