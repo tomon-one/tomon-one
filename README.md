@@ -21,7 +21,7 @@
 
 ### About
 
-- When something I need is missing, or the existing tools don't suit me, I just write my own. That's how **[cloudless](https://github.com/tomon-one/cloudless)**, **[byway](https://github.com/tomon-one/byway)**, **[Kogda Para?](https://github.com/tomon-one/kogda-para)**, **[Pereliv](https://github.com/tomon-one/pereliv)**, **[Build Shard](https://www.nexusmods.com/cyberpunk2077/mods/36822)** and **[Radioport Hack](https://www.nexusmods.com/cyberpunk2077/mods/37625)** came to be
+- When something I need is missing, or the existing tools don't suit me, I just write my own. That's how **[cloudless](https://github.com/tomon-one/cloudless)**, **[byway](https://github.com/tomon-one/byway)**, **[Kogda Para?](https://github.com/tomon-one/kogda-para)**, **[Pereliv](https://github.com/tomon-one/pereliv)**, **[Build Shard](https://www.nexusmods.com/cyberpunk2077/mods/36822)**, **[Radioport Hack](https://www.nexusmods.com/cyberpunk2077/mods/37625)** and **[openwrt-leds-night](https://github.com/tomon-one/openwrt-leds-night)** came to be
 - Studying to be a system administrator
 - My PC is mostly for music and work: The Cardigans most of all
 - Monochrome, minimalism, and everything tuned to the last pixel
@@ -30,6 +30,7 @@
 
 ### Now
 
+- **[openwrt-leds-night](https://github.com/tomon-one/openwrt-leds-night)** puts my router's LEDs on a schedule. Even the Ethernet ports go dark at night.
 - **[tomon.space](https://tomon.space/)** is up in English and Russian. I hid eight game references on the home page.
 - [Pereliv](https://github.com/tomon-one/pereliv/releases/tag/pr-%D0%98%D1%81%D0%BA%D1%80%D0%B0.0.1.1) 0.1.1 "Iskra" is out in pre-release. The local music player loads album covers faster on Linux, previews gradient directions in Settings, and now resumes playback on Android when audio focus returns after a voice message.
 - **[Kogda Para?](https://github.com/tomon-one/kogda-para/releases/tag/r-%D0%93%D0%BE%D0%BB%D0%B5%D1%86.1.3.1)** 1.3.1 "Golets" is out: compare two groups’ schedules side by side or share both as one image. The Android app and website also show exam and consultation schedules.
