@@ -3,18 +3,22 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dart%20%C2%B7%20Flutter-000?style=flat-square&logo=flutter&logoColor=fff">
-  <img src="https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=fff">
-  <img src="https://img.shields.io/badge/Kotlin-000?style=flat-square&logo=kotlin&logoColor=fff">
-  <img src="https://img.shields.io/badge/Shell-000?style=flat-square&logo=gnubash&logoColor=fff">
-  <img src="https://img.shields.io/badge/ucode-000?style=flat-square&logo=openwrt&logoColor=fff">
-  <img src="https://img.shields.io/badge/OpenWrt-000?style=flat-square&logo=openwrt&logoColor=fff">
+  <img src="https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=fff" alt="Rust">
+  <img src="https://img.shields.io/badge/C%2B%2B%20%C2%B7%20Qt-000?style=flat-square&logo=cplusplus&logoColor=fff" alt="C++ · Qt">
+  <img src="https://img.shields.io/badge/Kotlin-000?style=flat-square&logo=kotlin&logoColor=fff" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=fff" alt="Python">
+  <img src="https://img.shields.io/badge/Shell-000?style=flat-square&logo=gnubash&logoColor=fff" alt="Shell">
+  <img src="https://img.shields.io/badge/ucode-000?style=flat-square&logo=openwrt&logoColor=fff" alt="ucode">
   <br>
-  <img src="https://img.shields.io/badge/Rust-2b2b2b?style=flat-square&logo=rust&logoColor=aaa">
-  <img src="https://img.shields.io/badge/C%2B%2B-2b2b2b?style=flat-square&logo=cplusplus&logoColor=aaa">
-  <img src="https://img.shields.io/badge/JavaScript-2b2b2b?style=flat-square&logo=javascript&logoColor=aaa">
-  <img src="https://img.shields.io/badge/QML%20%C2%B7%20Lua-2b2b2b?style=flat-square&logo=qt&logoColor=aaa">
+  <img src="https://img.shields.io/badge/TypeScript-2b2b2b?style=flat-square&logo=typescript&logoColor=aaa" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-2b2b2b?style=flat-square&logo=javascript&logoColor=aaa" alt="JavaScript">
+  <img src="https://img.shields.io/badge/QML-2b2b2b?style=flat-square&logo=qt&logoColor=aaa" alt="QML">
+  <img src="https://img.shields.io/badge/Lua-2b2b2b?style=flat-square&logo=lua&logoColor=aaa" alt="Lua">
   <br><sub>main stack · also used</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenWrt-000?style=flat-square&logo=openwrt&logoColor=fff" alt="OpenWrt">
 </p>
 
 ---
