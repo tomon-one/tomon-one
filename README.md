@@ -18,6 +18,8 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Fedora-000?style=flat-square&logo=fedora&logoColor=fff" alt="Fedora">
+  <img src="https://img.shields.io/badge/Android-000?style=flat-square&logo=android&logoColor=fff" alt="Android">
   <img src="https://img.shields.io/badge/OpenWrt-000?style=flat-square&logo=openwrt&logoColor=fff" alt="OpenWrt">
 </p>
 
