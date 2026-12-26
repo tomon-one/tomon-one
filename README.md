@@ -2,6 +2,8 @@
   <img src="assets/typing.svg" width="520" alt="Hi, I'm Tomon one. Linux · Android · OpenWrt. Building my own music player. Tracks flow into each other. New sleeve, same stack. Long gone before daylight. Good morning, Night City. Another day in paradise, right? Chippin' in on open source. Netrunner with a katana. You can't run from me. A professional adapts. Only smart moves from here. Writing /dev/tomon">
 </p>
 
+<p align="center"><strong>Independent software. Unreasonable ambitions.</strong></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=fff" alt="Rust">
   <img src="https://img.shields.io/badge/C%2B%2B%20%C2%B7%20Qt-000?style=flat-square&logo=cplusplus&logoColor=fff" alt="C++ · Qt">
