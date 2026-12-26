@@ -36,6 +36,8 @@
 
 ### Now
 
+- **[ZVELL](https://github.com/tomon-one/zvell)** is on GitHub under Apache 2.0. It is a lossless codec for 16- and 24-bit stereo, with a C library and a CLI that converts FLAC to .zvell and back. The first public version is 0.1.0-beta.1.
+
 - **[openwrt-leds-night](https://github.com/tomon-one/openwrt-leds-night)** puts my router's LEDs on a schedule. Even the Ethernet ports go dark at night.
 - **[tomon.space](https://tomon.space/)** is up in English and Russian. I hid eight game references on the home page.
 - [Pereliv](https://github.com/tomon-one/pereliv/releases/tag/pr-%D0%91%D0%BB%D0%B8%D0%BA.0.2.1-build.8) 0.2.1 "Blik", build 8, is out as a pre-release. The Linux and Android builds now play ZVELL, my experimental lossless audio codec, with seeking, tags, and artwork.
