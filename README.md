@@ -38,8 +38,8 @@
 
 ### Now
 
+- **[ZVELL 0.2.0](https://github.com/tomon-one/zvell/releases/tag/v0.2.0)** is out as a pre-release. My lossless audio codec now supports up to 8 channels for FLAC and 12 for WAV and RF64. If you encode a FLAC with `--exact` and leave the tags alone, you can get the original file back byte for byte.
 - **[Pereliv](https://github.com/tomon-one/pereliv/releases/tag/pr-%D0%9B%D1%83%D1%87.0.3.0)** 0.3.0 "Luch", build 9, is out as a pre-release. You can now import and export M3U and M3U8 playlists and play six more audio formats. You can also choose the audio output on Linux and Android 9 or later.
-- **[ZVELL](https://github.com/tomon-one/zvell)** is on GitHub under Apache 2.0. It is a lossless codec for 16- and 24-bit stereo, with a C library and a CLI that converts FLAC to .zvell and back. The first public version is 0.1.0-beta.1.
 
 - **[openwrt-leds-night](https://github.com/tomon-one/openwrt-leds-night)** puts my router's LEDs on a schedule. Even the Ethernet ports go dark at night.
 - **[tomon.space](https://tomon.space/)** is up in English and Russian. I hid eight game references on the home page.
